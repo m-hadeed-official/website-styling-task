@@ -1,0 +1,22 @@
+.footer-sec {
+  background-color: purple;
+  color: white;
+}
+.footer-content-wrapper {
+  width: 90%;
+  margin: auto;
+  padding: 2rem 0;
+}
+.footer-heading {
+  font-size: 2rem;
+}
+.footer-body {
+  display: flex;
+  justify-content: space-around;
+}
+.our-services-sec,
+.contact-us-sec {
+  display: flex;
+  flex-flow: column;
+  gap: 20px;
+}

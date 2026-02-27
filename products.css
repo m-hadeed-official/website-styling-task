@@ -6,7 +6,8 @@
   gap: 3rem;
   background: #cea5d5;
   width: 90%;
-  margin: 0 auto;
+  margin: 2rem auto;
+  border-radius: 15px;
 }
 .product-card-wrapper {
   display: grid;
@@ -46,4 +47,8 @@
 }
 .card-btn {
   padding: 10px 15px;
+  border-radius: 15px;
+}
+.card-btn:hover {
+  background-color: purple;
 }

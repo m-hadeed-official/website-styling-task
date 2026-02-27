@@ -1,0 +1,21 @@
+.hero-sec {
+  position: relative;
+  height: 80vh;
+  background-color: #cea5d568;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-img {
+  width: 100%;
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: -1;
+  height: 100%;
+}
+.hero-heading {
+  font-size: 8rem;
+  font-weight: bold;
+  color: var(--clr-pri);
+}

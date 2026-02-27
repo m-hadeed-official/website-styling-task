@@ -1,0 +1,27 @@
+.about-sec {
+  padding: 3rem 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+}
+.about-heading {
+  font-size: 2.5rem;
+  color: var(--clr-pri);
+  border: 5px solid purple;
+  padding: 1rem 1.5rem;
+}
+.about-img {
+  width: 400px;
+  border: 5px solid purple;
+}
+.about-head-img-wrapper {
+  display: flex;
+  flex-flow: column;
+  gap: 10px;
+}
+.about-paragraph {
+  font-size: 1.5rem;
+  inline-size: 50ch;
+  border: 5px solid purple;
+  padding: 10px 15px;
+}
